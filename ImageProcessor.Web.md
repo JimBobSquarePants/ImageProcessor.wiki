@@ -19,24 +19,27 @@ Alpha Transparency
 Imageprocessor can adjust the alpha transparency of png images. Simply pass the desired percentage value (without the '%') to the processor.
 
 e.g.
-
-    <img src="/images.yourimage.jpg?alpha=60" alt="60% alpha image"/>
+```html
+<img src="/images.yourimage.jpg?alpha=60" alt="60% alpha image"/>
+```
 
 Brightness
 ==================
 Imageprocessor can adjust the brightness of images. Simply pass the desired value (-100 to 100) to the processor.
 
 e.g.
-
-    <img src="/images.yourimage.jpg?brightness=60" alt="60 brightness"/>
+```html
+<img src="/images.yourimage.jpg?brightness=60" alt="60 brightness"/>
+```
     
 Contrast
 ==================
 Imageprocessor can adjust the contrast of images. Simply pass the desired value (-100 to 100) to the processor.
 
 e.g.
-
-    <img src="/images.yourimage.jpg?contrast=60" alt="60 contrast"/>
+```html
+<img src="/images.yourimage.jpg?contrast=60" alt="60 contrast"/>
+```
     
 Crop
 ====
@@ -44,8 +47,9 @@ Crop
 Cropping an image is easy. Simply pass the top-left and bottom-right coordinates and the processor will work out the rest.
 
 e.g.
-
-    <img src="/images.yourimage.jpg?crop=5-5-200-200" alt="your cropped image"/>
+```html
+<img src="/images.yourimage.jpg?crop=5-5-200-200" alt="your cropped image"/>
+```
     
 Filters
 =======
@@ -66,8 +70,9 @@ Current filters include:
   - invert
 
 e.g.
-
-    <img src="/images.yourimage.jpg?filter=polaroid" alt="classic polaroid look"/>
+```html
+<img src="/images.yourimage.jpg?filter=polaroid" alt="classic polaroid look"/>
+```
 
 Flip
 =======
@@ -76,8 +81,10 @@ Imageprocessor can flip your image either horizontally or vertically.
 
 e.g.
 
-    <img src="/images.yourimage.jpg?flip=horizontal" alt="horizontal"/>
-    <img src="/images.yourimage.jpg?flip=vertical" alt="vertical"/>
+```html
+<img src="/images.yourimage.jpg?flip=horizontal" alt="horizontal"/>
+<img src="/images.yourimage.jpg?flip=vertical" alt="vertical"/>
+```
 
 
 Format
@@ -93,8 +100,9 @@ Supported file format just now are:
   - gif (requires full trust)
 
 e.g.
-
-    <img src="/images.yourimage.jpg?format=gif" alt="your image as a gif"/>
+```html
+<img src="/images.yourimage.jpg?format=gif" alt="your image as a gif"/>
+```
 
 Quality
 ======
@@ -102,59 +110,61 @@ Quality
 Whilst Imageprocessor delivers an excellent quality/filesize ratio it also allows you to change the quality of jpegs on-the-fly.
 
 e.g.
-
-    <img src="/images.yourimage.jpg?quality=65" alt="your image at quality 30"/>
+```html
+<img src="/images.yourimage.jpg?quality=65" alt="your image at quality 30"/>
+```
     
 Resize
 ======
-
-    <img src="/images.yourimage.jpg?width=200" alt="your resized image"/>
+```html
+<img src="/images.yourimage.jpg?width=200" alt="your resized image"/>
+```
 
 Will resize your image to 200px wide whilst keeping the correct aspect ratio.
 
 Remote files can also be requested and cached by prefixing the src with a value set in the web.config 
 
 e.g.
-
-    <img src="remote.axd/http://url/images.yourimage.jpg?width=200" alt="your resized image"/>
-
+```html
+<img src="remote.axd/http://url/images.yourimage.jpg?width=200" alt="your resized image"/>
+```
 Will resize your remote image to 200px wide whilst keeping the correct aspect ratio.
 
 Changing both width and height requires the following syntax:
-
-    <img src="/images.yourimage.jpg?width=200&height=200" alt="your resized image"/>
-
+```html
+<img src="/images.yourimage.jpg?width=200&height=200" alt="your resized image"/>
+```
 
 Rotate
 ======
-
 Imageprocessor can rotate your images without clipping. You can also optionally fill the background color for image types without transparency.
 
 e.g.
-
-    <img src="/images.yourimage.jpg?rotate=26" alt="your image rotated"/>
-    <img src="/images.yourimage.jpg?rotate=angle-54|bgcolor-fff" alt="your image rotated"/>
+```html
+<img src="/images.yourimage.jpg?rotate=26" alt="your image rotated"/>
+<img src="/images.yourimage.jpg?rotate=angle-54|bgcolor-fff" alt="your image rotated"/>
+```
 
 Saturation
 ==================
 Imageprocessor can adjust the saturation of images. Simply pass the desired value (-100 to 100) to the processor.
 
 e.g.
-
-    <img src="/images.yourimage.jpg?saturation=60" alt="60 saturation"/>
+```html
+<img src="/images.yourimage.jpg?saturation=60" alt="60 saturation"/>
+```
     
 Vignette
-======
-
+========
 Imageprocessor can also add a vignette effect to images.
 
 e.g.
-
-    <img src="/images.yourimage.jpg?vignette=true" alt="your image vignetted"/>
+```html
+<img src="/images.yourimage.jpg?vignette=true" alt="your image vignetted"/>
+```
 
 Watermark
 =========
-
 Imageprocessor can add watermark text to your images with a wide range of options. Each option can be ommited and can be added in any order. Just ensure that they are pipe "|" separated:
 
   - text
@@ -166,7 +176,8 @@ Imageprocessor can add watermark text to your images with a wide range of option
   - position (x,y)
 
 e.g.
-
-    <img src="/images.yourimage.jpg?watermark=watermark=text-test text|color-fff|size-36|style-italic|opacity-80|position-30-150|shadow-true|font-arial" alt="watermark"/>
+```html
+<img src="/images.yourimage.jpg?watermark=watermark=text-test text|color-fff|size-36|style-italic|opacity-80|position-30-150|shadow-true|font-arial" alt="watermark"/>
+```
     
 Internally it uses a class named `TextLayer` to add the watermark text.
