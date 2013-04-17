@@ -12,9 +12,9 @@ ImageProcessor.dll
     ImageFormat format = ImageFormat.Jpeg;
     Size size = new Size(150, 0)
 
-    using (var inStream = new MemoryStream(photoBytes))
+    using (MemoryStream inStream = new MemoryStream(photoBytes))
     {
-        using (var outStream = new MemoryStream())
+        using (MemoryStream outStream = new MemoryStream())
         {
             using (ImageFactory imageFactory = new ImageFactory())
             {
@@ -29,3 +29,23 @@ ImageProcessor.dll
             // Do something with the stream.
         }
     }
+
+Methods
+=======
+
+### Load
+
+Loads the image to process. Always call this method first.
+
+**Load(MemoryStream memoryStream)**
+
+Parameters
+* *memoryStream* 
+  - The `System.IO.MemoryStream` containing the image information.
+
+
+**Load(string imagePath)**
+
+Parameters
+* *imagePath* 
+  - The absolute path to the image to load.
