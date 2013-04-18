@@ -97,7 +97,7 @@ Parameters
   - The query-string parameters to process.
 
 Alpha
-==============
+=====
 
 Changes the opacity of the current image.
 
@@ -110,7 +110,7 @@ Parameters
   - The percentage by which to alter the images opacity. Any integer between 0 and 100.
 
 Brightness
-==============
+==========
 
 Changes the brightness of the current image.
 
@@ -123,7 +123,7 @@ Parameters
   - The percentage by which to alter the images brightness. Any integer between -100 and 100.
 
 Contrast
-==============
+========
 
 Changes the contrast of the current image.
 
@@ -136,7 +136,7 @@ Parameters
   - The percentage by which to alter the images contrast. Any integer between -100 and 100.
 
 Crop
-==============
+====
 
 Crops the current image to the given location and size.
 
@@ -147,3 +147,67 @@ Crop(Rectangle rectangle)
 Parameters
 * *rectangle* 
   - The `System.Drawing.Rectangle` containing the coordinates to crop the image to.
+
+Filter
+======
+
+Applies a filter to the current image.
+
+```c#
+Filter(string filterName)
+```
+
+Parameters
+* *filterName* 
+  - The name of the filter to add to the image.
+    
+Available filters are:
+* blackwhite
+* comic
+* lomograph
+* greyscale
+* polaroid
+* sepia
+* gotham
+* hisatch
+* losatch
+* invert
+
+Flip
+====
+
+Flips the current image either horizontally or vertically.
+
+```c#
+Flip(bool flipVertically)
+```
+
+Parameters
+* *flipVertically* 
+  - Whether to flip the image vertically.
+
+Format
+======
+
+Sets the output format of the current image to the matching `System.Drawing.Imaging.ImageFormat`.
+
+```c#
+Format(ImageFormat imageFormat)
+```
+
+Parameters
+* *imageFormat* 
+  - The `System.Drawing.Imaging.ImageFormat` to set the image to.
+
+Quality
+======
+
+Alters the output quality of the current image if the image is a jpeg.
+
+```c#
+Quality(int percentage)
+```
+
+Parameters
+* *percentage* 
+  - A value between 1 and 100 to set the quality to.
