@@ -5,6 +5,7 @@ The Web configuration has been set up with defaults upon installation via nuget 
     <!-- Whether to allow remote downloads -->
     <!-- The maximum allowed remote file size in bytes -->
     <!-- The remote file download timeout in milliseconds -->
+    <!-- Prefix path to use to identify remote url requests -->
     <security allowRemoteDownloads="true" timeout="300000" maxBytes="524288" remotePrefix="/remote.axd">
       <!--
       A list of white-listed urls from which we are allowed to download and process remote files.
