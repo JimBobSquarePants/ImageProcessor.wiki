@@ -44,7 +44,7 @@ e.g.
 Crop
 ====
 
-Cropping an image is easy. Simply pass the top-left and bottom-right coordinates and the processor will work out the rest.
+Cropping an image is easy. Simply pass the bottom-left and top-right coordinates and the processor will work out the rest.
 
 e.g.
 ```html
