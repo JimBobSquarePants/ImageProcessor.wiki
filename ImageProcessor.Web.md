@@ -153,7 +153,7 @@ e.g.
 ```html
 <img src="/images.yourimage.jpg?roundedcorners=26" alt="your image rounded"/>
 <img src="/images.yourimage.jpg?roundedcorners=radius-26|bgcolor-fff" alt="your image rounded"/>
-<img src="/images.yourimage.jpg?roundedcorners=radius-26|bgcolor-fff|tl-true|tr-true|bl-true|br-tru" alt="your image rounded"/>
+<img src="/images.yourimage.jpg?roundedcorners=radius-26|bgcolor-fff|tl-true|tr-true|bl-true|br-true" alt="your image rounded"/>
 ```
 
 Saturation
