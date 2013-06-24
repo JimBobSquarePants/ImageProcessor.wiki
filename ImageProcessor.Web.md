@@ -145,6 +145,17 @@ e.g.
 <img src="/images.yourimage.jpg?rotate=angle-54|bgcolor-fff" alt="your image rotated"/>
 ```
 
+Rounded Corners
+===============
+Imageprocessor can round the corners of your images. You can also optionally fill the background color for image types without transparency.
+
+e.g.
+```html
+<img src="/images.yourimage.jpg?roundedcorners=26" alt="your image rounded"/>
+<img src="/images.yourimage.jpg?roundedcorners=radius-26|bgcolor-fff" alt="your image rounded"/>
+<img src="/images.yourimage.jpg?roundedcorners=radius-26|bgcolor-fff|tl-true|tr-true|bl-true|br-tru" alt="your image rounded"/>
+```
+
 Saturation
 ==================
 Imageprocessor can adjust the saturation of images. Simply pass the desired value (-100 to 100) to the processor.
