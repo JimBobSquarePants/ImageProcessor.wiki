@@ -113,7 +113,17 @@ e.g.
 ```html
 <img src="/images.yourimage.jpg?quality=65" alt="your image at quality 30"/>
 ```
-    
+
+Remote
+======
+Remote files can also be requested and cached by prefixing the src with a value set in the web.config 
+All the normal functionality is then requested in the same way.
+e.g.
+```html
+<img src="remote.axd?http://url/images.yourimage.jpg?width=200" alt="your resized image"/>
+```
+Will resize your remote image to 200px wide whilst keeping the correct aspect ratio.
+
 Resize
 ======
 ```html
