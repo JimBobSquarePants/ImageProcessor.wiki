@@ -116,7 +116,8 @@ e.g.
 
 Remote
 ======
-Remote files can also be requested and cached by prefixing the src with a value set in the web.config 
+Remote files can also be requested and cached by prefixing the src with a value set in the web.config.
+ 
 All the normal functionality is then requested in the same way.
 e.g.
 ```html
