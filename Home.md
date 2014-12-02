@@ -2,7 +2,9 @@ Welcome to the ImageProcessor wiki!
 
 Here you will find more in depth documentation on how to use **[[ImageProcessor]]** and **[[ImageProcessor.Web]]**
 
-# Extending ImageProcessor: writing your own processor
+# Extending ImageProcessor
+
+## Writing your own processor
 
 Create a project, for instance ImageProcessor.Plugins.MyProcessor
 Create a new class inheriting from `ImageProcessor.Processors.IGraphicsProcessor`
@@ -20,7 +22,7 @@ Create a new class inheriting from `ImageProcessor.Processors.IGraphicsProcessor
         }
     }
 
-# Extending ImageProcessor: using your shiny new processor
+## Using your shiny new processor
 
 Create an extension class. Your extension should be based on the following structure:
 
