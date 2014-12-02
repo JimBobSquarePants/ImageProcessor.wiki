@@ -9,35 +9,39 @@ Here you will find more in depth documentation on how to use **[[ImageProcessor]
 Create a project, for instance ImageProcessor.Plugins.MyProcessor
 Create a new class inheriting from `ImageProcessor.Processors.IGraphicsProcessor`
 
-    public class MyProcessor : IGraphicsProcessor
+````csharp
+public class MyProcessor : IGraphicsProcessor
+{
+    public dynamic DynamicParameter { get; set; }
+
+    public Dictionary<string, string> Settings { get; set; }
+
+    public Image ProcessImage(ImageFactory factory)
     {
-        public dynamic DynamicParameter { get; set; }
-
-        public Dictionary<string, string> Settings { get; set; }
-
-        public Image ProcessImage(ImageFactory factory)
-        {
-            Image processedImage = DoMyThing(factory.Image);
-            return processedImage;
-        }
+        Image processedImage = DoMyThing(factory.Image);
+        return processedImage;
     }
+}
+````
 
 ## Using your shiny new processor
 
 Create an extension class. Your extension should be based on the following structure:
 
-    public static class ImageFactoryExtensions
+````csharp
+public static class ImageFactoryExtensions
+{
+    public static ImageFactory ProcessWithMyFilter(this ImageFactory factory, int myParameter)
     {
-        public static ImageFactory ProcessWithMyFilter(this ImageFactory factory, int myParameter)
+        if (factory.ShouldProcess)
         {
-            if (factory.ShouldProcess)
-            {
-                // TODO: Sanitize the input.
+            // TODO: Sanitize the input.
 
-                MyProcessor processor = new MyProcessor();
-                factory.CurrentImageFormat.ApplyProcessor(processor.ProcessImage, factory);
-            }
-
-            return factory;
+            MyProcessor processor = new MyProcessor();
+            factory.CurrentImageFormat.ApplyProcessor(processor.ProcessImage, factory);
         }
+
+        return factory;
     }
+}
+````
