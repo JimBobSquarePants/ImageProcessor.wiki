@@ -37,7 +37,7 @@ public static class ImageFactoryExtensions
         {
             // TODO: Sanitize the input.
 
-            MyProcessor processor = new MyProcessor();
+            MyProcessor processor = new MyProcessor { DynamicParameter = myParameter };
             factory.CurrentImageFormat.ApplyProcessor(processor.ProcessImage, factory);
         }
 
